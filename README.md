@@ -60,7 +60,6 @@
 | ד׳ | נִיקַן דִ׳י | nikan dzy | dz | ts | z |
 | ה׳ | נִיקַן הֶי | nikan hei | h' | x | h |
 | כ׳ ך׳ | נִיקַן כִף | nikan kif | k' | kʰ | k |
-| צ׳ ץ׳ | נִיקַן צָ׳דִי | nikan tsadi | ts | tsʰ | c |
 | שׁ׳ | נִיקַן שִׁ׳י | nikan žy | ž | ʐ | r |
 | ת׳ | נִיקַן תִ׳י | nikan tsy | ts | tsʰ | c |
 
